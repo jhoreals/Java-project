@@ -71,12 +71,14 @@ Method 2: Using .JAR
 Method 3: Run it via CMD
 
 1. Windows + R
-2. Copy and paste this
-3. Make sure it is in the same folder path
+2. Type cmd
+3. Copy and paste this
+4. Make sure it is in the same folder path
 
 1st: C:\Users\User>cd C:\Users\User\Documents\NetBeansProjects\MySwingApp_Group_2\dist
 
 
 2nd: C:\Users\User\Documents\NetBeansProjects\MySwingApp_Group_2\dist>java -jar MySwingApp_Group_2.jar
+
 
 
